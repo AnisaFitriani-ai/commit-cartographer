@@ -1,0 +1,1 @@
+# Zero runtime dependencies. Uses git CLI.
